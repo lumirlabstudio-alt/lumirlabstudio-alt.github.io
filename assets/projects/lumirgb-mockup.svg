@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="lumirgb-title lumirgb-desc">
+  <title id="lumirgb-title">LumiRGB desktop interface</title>
+  <desc id="lumirgb-desc">An illustrative desktop application showing RGB controls and hardware controls.</desc>
+  <rect width="1200" height="800" rx="24" fill="#0b111a"></rect>
+  <rect x="20" y="20" width="1160" height="760" rx="18" fill="none" stroke="rgba(255,255,255,0.08)"></rect>
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <path d="M60 0v800M120 0v800M180 0v800M240 0v800M300 0v800M360 0v800M420 0v800M480 0v800M540 0v800M600 0v800M660 0v800M720 0v800M780 0v800M840 0v800M900 0v800M960 0v800M1020 0v800M1080 0v800M1140 0v800"></path>
+    <path d="M0 80h1200M0 140h1200M0 200h1200M0 260h1200M0 320h1200M0 380h1200M0 440h1200M0 500h1200M0 560h1200M0 620h1200M0 680h1200M0 740h1200"></path>
+  </g>
+  <text x="48" y="64" fill="#e9edf5" font-size="26" font-weight="700" letter-spacing="-0.02em" font-family="Inter, Segoe UI, system-ui, sans-serif">LumiRGB</text>
+  <rect x="48" y="78" width="52" height="3" rx="1.5" fill="#5b8cff"></rect>
+  <g fill="rgba(255,255,255,0.18)">
+    <rect x="980" y="46" width="64" height="6" rx="3"></rect>
+    <rect x="1056" y="46" width="48" height="6" rx="3"></rect>
+    <rect x="1116" y="46" width="36" height="6" rx="3"></rect>
+  </g>
+  <rect x="48" y="120" width="220" height="600" rx="16" fill="#0e1520" stroke="rgba(255,255,255,0.07)"></rect>
+  <text x="76" y="172" fill="#7e8a9d" font-size="14" font-family="Inter, Segoe UI, system-ui, sans-serif">Workspace</text>
+  <rect x="60" y="208" width="3" height="26" rx="1.5" fill="#5b8cff"></rect>
+  <text x="76" y="228" fill="#e9edf5" font-size="18" font-family="Inter, Segoe UI, system-ui, sans-serif">Overview</text>
+  <text x="76" y="286" fill="#a6b1c2" font-size="18" font-family="Inter, Segoe UI, system-ui, sans-serif">RGB</text>
+  <text x="76" y="344" fill="#a6b1c2" font-size="18" font-family="Inter, Segoe UI, system-ui, sans-serif">Hardware</text>
+  <text x="76" y="402" fill="#a6b1c2" font-size="18" font-family="Inter, Segoe UI, system-ui, sans-serif">Settings</text>
+  <rect x="76" y="650" width="160" height="2" rx="1" fill="rgba(255,255,255,0.1)"></rect>
+  <rect x="296" y="120" width="856" height="600" rx="16" fill="#0d141f" stroke="rgba(255,255,255,0.08)"></rect>
+  <circle cx="560" cy="400" r="170" fill="#0b111a" stroke="rgba(255,255,255,0.08)"></circle>
+  <path d="M560 400 560 230A170 170 0 0 1 707.2 485Z" fill="#e08b8b"></path>
+  <path d="M560 400 707.2 485A170 170 0 0 1 412.8 485Z" fill="#74c9a6"></path>
+  <path d="M560 400 412.8 485A170 170 0 0 1 560 230Z" fill="#5b8cff"></path>
+  <circle cx="560" cy="400" r="12" fill="#070a10"></circle>
+  <circle cx="560" cy="400" r="30" fill="none" stroke="#5b8cff"></circle>
+  <circle cx="560" cy="400" r="5" fill="#5b8cff"></circle>
+  <text x="560" y="622" text-anchor="middle" fill="#a6b1c2" font-size="18" font-family="Inter, Segoe UI, system-ui, sans-serif">RGB</text>
+  <text x="820" y="250" fill="#a6b1c2" font-size="16" font-family="Inter, Segoe UI, system-ui, sans-serif">Red</text>
+  <text x="1120" y="250" text-anchor="end" fill="#e08b8b" font-size="14" font-family="Inter, Segoe UI, system-ui, sans-serif">#E08B8B</text>
+  <rect x="820" y="262" width="300" height="8" rx="4" fill="#1a2433"></rect>
+  <rect x="820" y="262" width="210" height="8" rx="4" fill="#e08b8b"></rect>
+  <circle cx="1030" cy="266" r="9" fill="#e9edf5" stroke="#0b111a" stroke-width="2"></circle>
+  <text x="820" y="340" fill="#a6b1c2" font-size="16" font-family="Inter, Segoe UI, system-ui, sans-serif">Green</text>
+  <text x="1120" y="340" text-anchor="end" fill="#74c9a6" font-size="14" font-family="Inter, Segoe UI, system-ui, sans-serif">#74C9A6</text>
+  <rect x="820" y="352" width="300" height="8" rx="4" fill="#1a2433"></rect>
+  <rect x="820" y="352" width="170" height="8" rx="4" fill="#74c9a6"></rect>
+  <circle cx="990" cy="356" r="9" fill="#e9edf5" stroke="#0b111a" stroke-width="2"></circle>
+  <text x="820" y="430" fill="#a6b1c2" font-size="16" font-family="Inter, Segoe UI, system-ui, sans-serif">Blue</text>
+  <text x="1120" y="430" text-anchor="end" fill="#5b8cff" font-size="14" font-family="Inter, Segoe UI, system-ui, sans-serif">#5B8CFF</text>
+  <rect x="820" y="442" width="300" height="8" rx="4" fill="#1a2433"></rect>
+  <rect x="820" y="442" width="240" height="8" rx="4" fill="#5b8cff"></rect>
+  <circle cx="1060" cy="446" r="9" fill="#e9edf5" stroke="#0b111a" stroke-width="2"></circle>
+  <path d="M820 500h300" stroke="rgba(255,255,255,0.08)" stroke-width="1"></path>
+  <text x="820" y="542" fill="#7e8a9d" font-size="14" font-family="Inter, Segoe UI, system-ui, sans-serif">Hardware</text>
+  <text x="820" y="582" fill="#a6b1c2" font-size="16" font-family="Inter, Segoe UI, system-ui, sans-serif">Controller</text>
+  <rect x="1080" y="568" width="42" height="22" rx="11" fill="#5b8cff"></rect>
+  <circle cx="1110" cy="579" r="8" fill="#ffffff"></circle>
+  <text x="820" y="642" fill="#a6b1c2" font-size="16" font-family="Inter, Segoe UI, system-ui, sans-serif">Strip</text>
+  <rect x="1080" y="628" width="42" height="22" rx="11" fill="#1a2433"></rect>
+  <circle cx="1108" cy="639" r="8" fill="#a6b1c2"></circle>
+  <text x="820" y="702" fill="#a6b1c2" font-size="16" font-family="Inter, Segoe UI, system-ui, sans-serif">Panel</text>
+  <rect x="1080" y="688" width="42" height="22" rx="11" fill="#1a2433"></rect>
+  <circle cx="1108" cy="699" r="8" fill="#a6b1c2"></circle>
+  <text x="48" y="764" fill="#7e8a9d" font-size="14" font-family="Inter, Segoe UI, system-ui, sans-serif">LumiRGB / Studio</text>
+</svg>
