@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('lumirlab-theme')||'dark'}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n-title="lumirgbPageDesc">LumirRGB — LumirLab Studio</title>
   <meta name="description" data-i18n-meta="lumirgbPageDesc" content="LumirRGB is Windows desktop software for RGB and hardware control. Explore the LumirRGB project by LumirLab Studio.">
@@ -28,7 +29,7 @@
       "areaServed": "New Zealand"
     }
   </script>
-  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -44,6 +45,7 @@
       </nav>
       <div class="header-actions">
         <a class="btn btn-secondary" href="../index.html#contact" data-i18n="contactBtn">Get in touch</a>
+        <button class="theme-toggle" id="th" type="button" aria-label="Dark / Light">☀ / ☾</button>
         <div class="lang-switch" aria-label="Choose language">
           <span class="lang-item active" data-lang="en">EN</span>
           <span class="lang-item" data-lang="vi">VI</span>
@@ -89,7 +91,7 @@
             <div class="project-logo-badge">
               <img src="../assets/projects/lumirgb-logo.png" alt="LumirRGB logo" width="48" height="78">
             </div>
-            <img src="../assets/projects/lumirgb-showcase-01-en.webp" data-i18n-src-en="../assets/projects/lumirgb-showcase-01-en.webp" data-i18n-src-vi="../assets/projects/lumirgb-showcase-01-vi.webp" alt="LumirRGB showcase: High performance RGB control for Windows gamers." width="1200" height="800" loading="eager" decoding="async">
+            <img src="../assets/projects/lumirrgb-promo.png" data-i18n-src-en="../assets/projects/lumirrgb-promo.png" data-i18n-src-vi="../assets/projects/lumirrgb-promo.png" alt="LumirRGB showcase: High performance RGB control for Windows gamers." width="1200" height="800" loading="eager" decoding="async">
           </div>
         </figure>
       </div>
@@ -100,8 +102,12 @@
         <div class="project-content-grid">
           <div class="project-content-copy" data-reveal>
             <h2 data-i18n="overview">Overview</h2>
-            <p data-i18n="lumirgbOverviewP1">LumiRGB is a Windows desktop application built around RGB and hardware control. It gives users a desktop environment for adjusting RGB settings and working with connected hardware.</p>
+            <p data-i18n="lumirgbOverviewP1">LumirRGB is a Windows desktop application built around RGB and hardware control. It gives users a desktop environment for adjusting RGB settings and working with connected hardware.</p>
             <p data-i18n="lumirgbOverviewP2">The project is intentionally scoped to its core purpose: practical control, not a broad platform. The interface should make the direct actions clear and the result easy to understand.</p>
+            <figure>
+              <img src="../assets/projects/lumirgb-uxui-future.png" alt="Future UX/UI concept for LumirRGB" width="600" height="400" loading="lazy" decoding="async">
+              <figcaption data-i18n="futureConceptLabel">Future UX/UI Concept — Planned Direction (not yet implemented)</figcaption>
+            </figure>
             <dl class="project-list">
               <div>
                 <dt data-i18n="platform">Platform</dt>
@@ -128,29 +134,29 @@
       <div class="container">
         <div class="section-head">
           <h2 data-reveal data-i18n="journeyHeading">Development Journey</h2>
-          <p class="lead" data-reveal data-i18n="journeyLead">How LumiRGB came to be.</p>
+          <p class="lead" data-reveal data-i18n="journeyLead">How LumirRGB came to be.</p>
         </div>
 
         <div class="journey-grid">
           <article class="journey-step" data-reveal>
             <h3 data-i18n="journeyIdea">Initial idea</h3>
-            <p data-i18n="journeyLumiRGBIdea">A lightweight RGB control tool for Windows gamers who care about FPS and system performance.</p>
+            <p data-i18n="journeyLumirRGBIdea">A lightweight RGB control tool for Windows gamers who care about FPS and system performance.</p>
           </article>
           <article class="journey-step" data-reveal>
             <h3 data-i18n="journeyProblem">Problem to solve</h3>
-            <p data-i18n="journeyLumiRGBProblem">Most RGB software consumes too many system resources, forcing gamers to choose between beautiful lighting and smooth gameplay.</p>
+            <p data-i18n="journeyLumirRGBProblem">Most RGB software consumes too many system resources, forcing gamers to choose between beautiful lighting and smooth gameplay.</p>
           </article>
           <article class="journey-step" data-reveal>
             <h3 data-i18n="journeyTech">Technology choice</h3>
-            <p data-i18n="journeyLumiRGBTech">Rust was chosen for its performance, memory safety, and low resource overhead — critical for gaming workloads.</p>
+            <p data-i18n="journeyLumirRGBTech">Rust was chosen for its performance, memory safety, and low resource overhead — critical for gaming workloads.</p>
           </article>
           <article class="journey-step" data-reveal>
             <h3 data-i18n="journeyChallenge">Technical challenges</h3>
-            <p data-i18n="journeyLumiRGBChallenge">Integrating with Windows RGB hardware APIs while keeping the application responsive and lightweight.</p>
+            <p data-i18n="journeyLumirRGBChallenge">Integrating with Windows RGB hardware APIs while keeping the application responsive and lightweight.</p>
           </article>
           <article class="journey-step" data-reveal>
             <h3 data-i18n="journeyCompleted">What's been completed</h3>
-            <p data-i18n="journeyLumiRGBCompleted">Core RGB control, hardware device management, and a focused desktop interface.</p>
+            <p data-i18n="journeyLumirRGBCompleted">Core RGB control, hardware device management, and a focused desktop interface.</p>
             <span class="journey-status" data-i18n="journeyStatusCompleted">Completed</span>
           </article>
         </div>
@@ -160,7 +166,7 @@
             <h3 data-i18n="visionHeading">Future Vision</h3>
             <span class="vision-tag" data-i18n="developmentVision">Development Vision</span>
           </div>
-          <p class="vision-lead" data-i18n="lumiVision">Build LumiRGB into a platform for managing and customizing peripherals from multiple brands in one place.</p>
+          <p class="vision-lead" data-i18n="lumiVision">Build LumirRGB into a platform for managing and customizing peripherals from multiple brands in one place.</p>
 
           <div class="vision-columns">
             <div class="vision-col">
@@ -186,7 +192,7 @@
 
           <div class="vision-roadmap">
             <span class="vision-label" data-i18n="futureRoadmap">Future Roadmap</span>
-            <span class="vision-note" data-i18n="journeyLumiRGBFuture">Support for more hardware brands, additional lighting effects, and game-sync features.</span>
+            <span class="vision-note" data-i18n="journeyLumirRGBFuture">Support for more hardware brands, additional lighting effects, and game-sync features.</span>
           </div>
 
           <p class="vision-shine" data-i18n="lumiShineMessage">LumirLab Studio — We are here to shine.</p>
@@ -198,7 +204,7 @@
       <div class="container">
         <a href="english-learning-alarm.html">
           <span data-i18n="nextProject">Next project</span>
-          <span class="next-title" data-i18n-html="alarmTitle">English Learning Alarm</span>
+          <span class="next-title" data-i18n-html="alarmTitle">Alarme</span>
           <span class="next-meta" data-i18n="metaAndroid">Android app</span>
         </a>
       </div>
@@ -229,6 +235,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js" defer></script>
+  <script src="../js/main.js?v=4" defer></script>
 </body>
 </html>

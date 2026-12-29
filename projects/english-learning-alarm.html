@@ -1,18 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('lumirlab-theme')||'dark'}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n-title="alarmPageDesc">English Learning Alarm — LumirLab Studio</title>
-  <meta name="description" data-i18n-meta="alarmPageDesc" content="English Learning Alarm is an Android application built with Flutter that combines alarm functionality with English learning. Explore the project by LumirLab Studio.">
+  <title data-i18n-title="alarmPageDesc">Alarme — LumirLab Studio</title>
+  <meta name="description" data-i18n-meta="alarmPageDesc" content="Alarme is an Android application built with Flutter that combines alarm functionality with English learning. Explore the project by LumirLab Studio.">
   <link rel="canonical" href="https://lumirlabstudio-alt.github.io/projects/english-learning-alarm.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_NZ">
-  <meta property="og:title" content="English Learning Alarm — LumirLab Studio">
+  <meta property="og:title" content="Alarme — LumirLab Studio">
   <meta property="og:description" content="Wake up and learn English — alarm app for Vietnamese learners.">
   <meta property="og:url" content="https://lumirlabstudio-alt.github.io/projects/english-learning-alarm.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="English Learning Alarm — LumirLab Studio">
+  <meta name="twitter:title" content="Alarme — LumirLab Studio">
   <meta name="twitter:description" content="Wake up and learn English — alarm app for Vietnamese learners.">
   <meta name="theme-color" content="#070a10">
   <link rel="icon" href="../assets/favicon.png" type="image/png">
@@ -28,7 +29,7 @@
       "areaServed": "New Zealand"
     }
   </script>
-  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/styles.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -44,6 +45,7 @@
       </nav>
       <div class="header-actions">
         <a class="btn btn-secondary" href="../index.html#contact" data-i18n="contactBtn">Get in touch</a>
+        <button class="theme-toggle" id="th" type="button" aria-label="Dark / Light">☀ / ☾</button>
         <div class="lang-switch" aria-label="Choose language">
           <span class="lang-item active" data-lang="en">EN</span>
           <span class="lang-item" data-lang="vi">VI</span>
@@ -63,7 +65,7 @@
         <a class="project-back" href="../index.html#projects" data-i18n="backToProjects">Back to projects</a>
         <div class="project-intro">
           <div class="project-intro-copy">
-            <h1 data-i18n-html="alarmTitle">English Learning Alarm</h1>
+            <h1 data-i18n-html="alarmTitle">Alarme</h1>
             <p class="project-intro-lede" data-i18n="alarmPageDesc">Wake up and learn English — alarm app for Vietnamese learners.</p>
           </div>
           <aside class="project-intro-side" aria-label="Project details">
@@ -89,7 +91,7 @@
             <div class="project-logo-badge">
               <img src="../assets/alarme/alarme-logo.png" alt="ALARME logo" width="48" height="42">
             </div>
-            <img src="../assets/alarme/alarme-showcase-01-en.webp" data-i18n-src-en="../assets/alarme/alarme-showcase-01-en.webp" data-i18n-src-vi="../assets/alarme/alarme-showcase-01-vi.webp" alt="English Learning Alarm showcase: Android app screens showing alarm and English learning interfaces." width="1200" height="800" loading="eager" decoding="async">
+            <img src="../assets/alarme/alarme-showcase-01-en.webp" data-i18n-src-en="../assets/alarme/alarme-showcase-01-en.webp" data-i18n-src-vi="../assets/alarme/alarme-showcase-01-vi.webp" alt="Alarme showcase: Android app screens showing alarm and English learning interfaces." width="1200" height="800" loading="eager" decoding="async">
           </div>
         </figure>
       </div>
@@ -100,7 +102,7 @@
         <div class="project-content-grid">
           <div class="project-content-copy" data-reveal>
             <h2 data-i18n="overview">Overview</h2>
-            <p data-i18n="alarmOverviewP1">English Learning Alarm is an Android application built with Flutter. It brings alarm functionality and English learning together in a single app, creating a daily routine that starts with waking up and continues with language practice.</p>
+            <p data-i18n="alarmOverviewP1">Alarme is an Android application built with Flutter. It brings alarm functionality and English learning together in a single app, creating a daily routine that starts with waking up and continues with language practice.</p>
             <p data-i18n="alarmOverviewP2">The app is designed around two clear purposes: an alarm and English learning. Both should remain immediate and easy to understand, without turning the experience into a separate lesson tool.</p>
             <dl class="project-list">
               <div>
@@ -132,7 +134,7 @@
       <div class="container">
         <div class="section-head">
           <h2 data-reveal data-i18n="journeyHeading">Development Journey</h2>
-          <p class="lead" data-reveal data-i18n="journeyLead">How English Learning Alarm came to be.</p>
+          <p class="lead" data-reveal data-i18n="journeyLead">How Alarme came to be.</p>
         </div>
 
         <div class="journey-grid">
@@ -226,6 +228,6 @@
     </div>
   </footer>
 
-  <script src="../js/main.js" defer></script>
+  <script src="../js/main.js?v=4" defer></script>
 </body>
 </html>

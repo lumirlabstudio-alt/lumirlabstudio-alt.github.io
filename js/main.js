@@ -7,7 +7,7 @@
   var I18N = {
     en: {
       titleHome: "LumirLab Studio — Independent Software & AI Innovation",
-      descHome: "LumirLab Studio is an independent software and AI innovation studio in New Zealand. Explore LumirRGB and English Learning Alarm.",
+      descHome: "LumirLab Studio is an independent software and AI innovation studio in New Zealand. Explore LumirRGB and Alarme.",
       skip: "Skip to content",
       navProjects: "Projects",
       navAbout: "About",
@@ -36,7 +36,7 @@
       viewProject: "View project",
       lumirgbTitle: "LumirRGB",
       lumirgbDesc: "RGB and hardware control in a focused desktop application.",
-      alarmTitle: "English Learning Alarm",
+      alarmTitle: "Alarme",
       alarmDesc: "An Android application that combines alarm functionality with English learning.",
       metaAndroid: "Android app",
       metaFlutter: "Built with Flutter",
@@ -55,7 +55,7 @@
       enquiriesDesc: "The public repository is the best place for project enquiries and corrections.",
       viewGitHub: "View GitHub",
       panelNote: "Independent software and AI innovation. New Zealand.",
-      tagline: "Turning Ideas Into Reality.",
+      tagline: "We are here to shine.",
       newZealand: "New Zealand",
       github: "GitHub",
       backToProjects: "Back to projects",
@@ -74,11 +74,11 @@
       androidApp: "Android app",
       builtWith: "Built with",
       alarmFocus: "Alarm and English learning",
-      alarmOverviewP1: "English Learning Alarm is an Android application built with Flutter. It brings alarm functionality and English learning together in a single app, creating a daily routine that starts with waking up and continues with language practice.",
+      alarmOverviewP1: "Alarme is an Android application built with Flutter. It brings alarm functionality and English learning together in a single app, creating a daily routine that starts with waking up and continues with language practice.",
       alarmOverviewP2: "The app is designed around two clear purposes: an alarm and English learning. Both should remain immediate and easy to understand, without turning the experience into a separate lesson tool.",
       alarmDesignFocus: "A single habit, two purposes. The alarm and the learning moment should feel connected, not competing.",
-      figcaptionAlarm: "Illustrative Android interface for English Learning Alarm, showing an alarm time and an English learning card.",
-      figcaptionAlarmReplace: "Illustrative preview. Replace this image with a real screenshot of English Learning Alarm when available.",
+      figcaptionAlarm: "Illustrative Android interface for Alarme, showing an alarm time and an English learning card.",
+      figcaptionAlarmReplace: "Illustrative preview. Replace this image with a real screenshot of Alarme when available.",
 
       journeyHeading: "Development Journey",
       journeyLead: "How LumirRGB came to be.",
@@ -134,7 +134,7 @@
     },
     vi: {
       titleHome: "LumirLab Studio — Phần mềm độc lập & đổi mới AI",
-      descHome: "LumirLab Studio là studio phần mềm và đổi mới AI độc lập tại New Zealand. Khám phá LumirRGB và English Learning Alarm.",
+      descHome: "LumirLab Studio là studio phần mềm và đổi mới AI độc lập tại New Zealand. Khám phá LumirRGB và Alarme.",
       skip: "Bỏ qua nội dung",
       navProjects: "Dự án",
       navAbout: "Về chúng tôi",
@@ -163,7 +163,7 @@
       viewProject: "Xem dự án",
       lumirgbTitle: "LumirRGB",
       lumirgbDesc: "Kiểm soát RGB và phần cứng trong một ứng dụng máy tính để bàn tập trung.",
-      alarmTitle: "English Learning Alarm",
+      alarmTitle: "Alarme",
       alarmDesc: "Ứng dụng Android kết hợp chức năng báo thức và học tiếng Anh.",
       metaAndroid: "Ứng dụng Android",
       metaFlutter: "Xây dựng với Flutter",
@@ -182,7 +182,7 @@
       enquiriesDesc: "Kho lưu trữ công cộng là nơi tốt nhất cho các câu hỏi và sửa lỗi về dự án.",
       viewGitHub: "Xem GitHub",
       panelNote: "Phần mềm độc lập và đổi mới AI. New Zealand.",
-      tagline: "Biến Ý Tưởng Thành Hiện Thực.",
+      tagline: "Chúng tôi đến để tỏa sáng.",
       newZealand: "New Zealand",
       github: "GitHub",
       backToProjects: "Quay lại dự án",
@@ -201,11 +201,11 @@
       androidApp: "Ứng dụng Android",
       builtWith: "Xây dựng với",
       alarmFocus: "Báo thức và học tiếng Anh",
-      alarmOverviewP1: "English Learning Alarm là một ứng dụng Android được xây dựng với Flutter. Nó kết hợp chức năng báo thức và học tiếng Anh vào một ứng dụng duy nhất, tạo một thói quen hàng ngày bắt đầu từ việc thức dậy và tiếp tục với thực hành ngôn ngữ.",
+      alarmOverviewP1: "Alarme là một ứng dụng Android được xây dựng với Flutter. Nó kết hợp chức năng báo thức và học tiếng Anh vào một ứng dụng duy nhất, tạo một thói quen hàng ngày bắt đầu từ việc thức dậy và tiếp tục với thực hành ngôn ngữ.",
       alarmOverviewP2: "Ứng dụng được thiết kế xung quanh hai mục đích rõ ràng: một báo thức và học tiếng Anh. Cả hai nên giữ ngay lập tức và dễ hiểu, mà không biến trải nghiệm thành một công cụ bài học riêng biệt.",
       alarmDesignFocus: "Một thói quen, hai mục đích. Báo thức và khoảnh khắc học tập nên cảm thấy kết nối, không cạnh tranh.",
-      figcaptionAlarm: "Giao diện Android minh họa cho English Learning Alarm, hiển thị thời gian báo thức và thẻ học tiếng Anh.",
-      figcaptionAlarmReplace: "Xem trước minh họa. Thay thế ảnh này bằng ảnh chụp màn hình thực tế của English Learning Alarm khi có sẵn.",
+      figcaptionAlarm: "Giao diện Android minh họa cho Alarme, hiển thị thời gian báo thức và thẻ học tiếng Anh.",
+      figcaptionAlarmReplace: "Xem trước minh họa. Thay thế ảnh này bằng ảnh chụp màn hình thực tế của Alarme khi có sẵn.",
 
       journeyHeading: "Quá trình phát triển",
       journeyLead: "Cách LumirRGB ra đời.",
@@ -446,7 +446,74 @@
     });
   }
 
+  function initTheme() {
+    var button = document.getElementById("th");
+    if (!button) return;
+    button.addEventListener("click", function () {
+      var next = root.dataset.theme === "light" ? "dark" : "light";
+      root.dataset.theme = next;
+      try { localStorage.setItem("lumirlab-theme", next); } catch (e) {}
+    });
+  }
+
+  function initPortal() {
+    if (reducedMotion.matches) return;
+    var KEY = "lumirlab-portal", leaving = false;
+
+    function portal(kind, x, y) {
+      var el = document.createElement("div");
+      el.className = "portal portal--" + kind;
+      el.setAttribute("aria-hidden", "true");
+      el.style.setProperty("--x", x + "px");
+      el.style.setProperty("--y", y + "px");
+      document.body.appendChild(el);
+      return el;
+    }
+
+    try {
+      var arrived = sessionStorage.getItem(KEY);
+      if (arrived) {
+        sessionStorage.removeItem(KEY);
+        var out = portal(arrived, innerWidth / 2, innerHeight / 2);
+        out.classList.add("portal--out");
+        out.addEventListener("animationend", function (e) { if (e.target === out) out.remove(); });
+      }
+    } catch (e) {}
+
+    document.addEventListener("click", function (event) {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      var hit = event.target.closest(".project-link, .project-visual, .next-project a");
+      if (!hit) return;
+      var card = hit.closest(".project-feature");
+      var link = hit.matches("a") ? hit : card && card.querySelector(".project-link");
+      if (!link) return;
+      event.preventDefault();
+      if (leaving) return;
+      leaving = true;
+      var kind = /lumirgb/.test(link.getAttribute("href")) ? "rgb" : "dawn";
+      var box = (card ? card.querySelector(".project-visual") : link).getBoundingClientRect();
+      var x = box.left + box.width / 2, y = box.top + box.height / 2;
+      var dive = window.lumirDive ? 420 : 0;
+      if (dive) window.lumirDive(x, y);
+      setTimeout(function () {
+        portal(kind, x, y);
+        try { sessionStorage.setItem(KEY, kind); } catch (e) {}
+        setTimeout(function () { location.href = link.href; }, 650);
+      }, dive);
+    });
+
+    window.addEventListener("pageshow", function (event) {
+      if (!event.persisted) return;
+      leaving = false;
+      document.querySelectorAll(".portal").forEach(function (el) { el.remove(); });
+      try { sessionStorage.removeItem(KEY); } catch (e) {}
+      if (window.lumirDive) window.lumirDive(null);
+    });
+  }
+
   function init() {
+    initPortal();
+    initTheme();
     setYear();
     initHeader();
     initI18n();
